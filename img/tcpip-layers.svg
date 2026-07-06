@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" font-family="Arial, sans-serif">
+  <rect width="560" height="320" fill="#ffffff"/>
+  <text x="280" y="26" fill="#0b2545" font-size="16" font-weight="bold" text-anchor="middle">The TCP/IP Model</text>
+
+  <!-- Layer bars -->
+  <g font-size="15">
+    <rect x="60" y="45" width="300" height="52" rx="6" fill="#0f9bb3"/>
+    <text x="210" y="77" fill="#ffffff" text-anchor="middle">Application</text>
+
+    <rect x="60" y="105" width="300" height="52" rx="6" fill="#177f95"/>
+    <text x="210" y="137" fill="#ffffff" text-anchor="middle">Transport</text>
+
+    <rect x="60" y="165" width="300" height="52" rx="6" fill="#1f5d76"/>
+    <text x="210" y="197" fill="#ffffff" text-anchor="middle">Internet</text>
+
+    <rect x="60" y="225" width="300" height="52" rx="6" fill="#0b2545"/>
+    <text x="210" y="257" fill="#ffffff" text-anchor="middle">Link (Network Access)</text>
+  </g>
+
+  <!-- Example protocols -->
+  <g font-size="13" fill="#566675" text-anchor="start">
+    <text x="380" y="76">HTTP, DNS, SMTP</text>
+    <text x="380" y="136">TCP, UDP</text>
+    <text x="380" y="196">IP</text>
+    <text x="380" y="256">Ethernet, Wi-Fi</text>
+  </g>
+
+  <text x="210" y="300" fill="#566675" font-size="12" text-anchor="middle">data moves down the stack to send, up the stack to receive</text>
+</svg>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IP Addressing &amp; DNS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..800&display=swap" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>IP Addressing &amp; DNS</h1>
+        <p>How machines are labeled, and how names become numbers</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Overview</a>
+        <a href="model.html">TCP/IP Model</a>
+        <a href="protocols.html">Protocols</a>
+        <a href="addressing.html" class="active">Addressing &amp; DNS</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>IPv4 Addresses</h2>
+            <p>An IPv4 address is a 32-bit number, usually written as four decimal values
+                separated by dots, such as <strong>192.168.1.10</strong>. Each of those four
+                numbers is called an <strong>octet</strong> and can range from 0 to 255. Every
+                device that communicates over the internet needs a unique address so that packets
+                can be delivered to the right place.</p>
+
+            <figure>
+                <img src="img/ip-address.svg" alt="An IPv4 address 192.168.1.10 split into a network portion and a host portion">
+                <figcaption>An IPv4 address splits into a network portion and a host portion.</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Network vs. Host, and Subnet Masks</h2>
+            <p>An address is divided into two parts: a <strong>network portion</strong> that
+                identifies which network the device belongs to, and a <strong>host portion</strong>
+                that identifies the specific device on that network. A <strong>subnet mask</strong>
+                (often written in CIDR form like <em>/24</em>) marks where the network part ends
+                and the host part begins.</p>
+            <p>Some address ranges are reserved as <strong>private</strong> addresses for use
+                inside home and office networks (for example, anything starting with 192.168).
+                These are not routable on the public internet, which is why many devices can share
+                one public address through a router.</p>
+        </section>
+
+        <section>
+            <h2>IPv6, Briefly</h2>
+            <p>Because the internet has grown far beyond the roughly four billion addresses IPv4
+                allows, a newer standard called <strong>IPv6</strong> uses 128-bit addresses,
+                written as groups of hexadecimal digits. It provides an enormous address space so
+                the internet can keep expanding.</p>
+        </section>
+
+        <section>
+            <h2>The Domain Name System</h2>
+            <p>Typing a numeric address for every website would be impractical, so the
+                <strong>Domain Name System (DNS)</strong> maps human-friendly names to IP
+                addresses. When you enter a web address, your device asks a DNS resolver to look
+                up the matching IP before the connection is made.</p>
+            <ol>
+                <li>You type <em>example.com</em> into your browser.</li>
+                <li>Your device asks a DNS resolver for the matching IP address.</li>
+                <li>The resolver returns the address (for example, 93.184.216.34).</li>
+                <li>Your browser opens a connection to that address and loads the page.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>Sources:
+            <a href="https://developer.mozilla.org/en-US/docs/Glossary/IP_Address" target="_blank" rel="noopener">MDN Web Docs</a>,
+            <a href="https://www.cloudflare.com/learning/dns/what-is-dns/" target="_blank" rel="noopener">Cloudflare Learning Center</a>,
+            <a href="https://en.wikipedia.org/wiki/IP_address" target="_blank" rel="noopener">Wikipedia: IP address</a>
+        </p>
+        <p>CST 336 Internet Programming &mdash; Homework 1 &middot; Chad Smith</p>
+    </footer>
+</body>
+
+</html>

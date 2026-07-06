@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Networking Protocols</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..800&display=swap" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Key Networking Protocols</h1>
+        <p>The rule sets that actually move your data</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Overview</a>
+        <a href="model.html">TCP/IP Model</a>
+        <a href="protocols.html" class="active">Protocols</a>
+        <a href="addressing.html">Addressing &amp; DNS</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>TCP vs. UDP</h2>
+            <p>Both TCP and UDP live at the transport layer, but they make opposite trade-offs.
+                The two-column comparison below lays them side by side.</p>
+
+            <!-- This .columns block is the two-column layout (CSS grid) -->
+            <div class="columns">
+                <article class="card">
+                    <h3>TCP</h3>
+                    <p>Transmission Control Protocol is <strong>connection-oriented and
+                        reliable</strong>. Before sending data it establishes a connection with
+                        a handshake, then numbers every segment, resends anything lost, and puts
+                        everything back in order. It is the right choice when accuracy matters:
+                        web pages, email, and file transfers.</p>
+                </article>
+                <article class="card">
+                    <h3>UDP</h3>
+                    <p>User Datagram Protocol is <strong>connectionless and lightweight</strong>.
+                        It fires packets off without a handshake and without checking that they
+                        arrive. That makes it faster and lower-overhead, which suits live video,
+                        voice calls, and online games, where a little lost data matters less than
+                        speed.</p>
+                </article>
+            </div>
+
+            <figure>
+                <img src="img/tcp-handshake.svg" alt="Diagram of the TCP three-way handshake: SYN, SYN-ACK, and ACK between a client and server">
+                <figcaption>TCP opens a connection with a three-way handshake before any data is sent.</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Quick Comparison</h2>
+            <table>
+                <tr>
+                    <th>Feature</th>
+                    <th>TCP</th>
+                    <th>UDP</th>
+                </tr>
+                <tr>
+                    <td>Connection</td>
+                    <td>Established first (handshake)</td>
+                    <td>None</td>
+                </tr>
+                <tr>
+                    <td>Reliability</td>
+                    <td>Guaranteed, in order</td>
+                    <td>Best effort</td>
+                </tr>
+                <tr>
+                    <td>Speed / overhead</td>
+                    <td>Slower, more overhead</td>
+                    <td>Faster, minimal overhead</td>
+                </tr>
+                <tr>
+                    <td>Typical uses</td>
+                    <td>Web, email, file transfer</td>
+                    <td>Streaming, voice, gaming</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>IP and DNS</h2>
+            <article>
+                <h3>Internet Protocol (IP)</h3>
+                <p>IP works at the layer below TCP and UDP. It gives every device an address and
+                    routes each packet toward its destination, one network hop at a time. IP itself
+                    does not guarantee delivery &mdash; that is why TCP is layered on top when
+                    reliability is needed.</p>
+            </article>
+            <article>
+                <h3>Domain Name System (DNS)</h3>
+                <p>People remember names like <em>example.com</em>, but machines route by numeric
+                    IP addresses. DNS is the application-layer service that translates a name into
+                    the correct address, acting like the internet's phone book. The
+                    <a href="addressing.html">Addressing &amp; DNS</a> page covers this in more detail.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Sources:
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview" target="_blank" rel="noopener">MDN Web Docs</a>,
+            <a href="https://www.cloudflare.com/learning/ddos/glossary/user-datagram-protocol-udp/" target="_blank" rel="noopener">Cloudflare Learning Center</a>,
+            <a href="https://en.wikipedia.org/wiki/Transmission_Control_Protocol" target="_blank" rel="noopener">Wikipedia: Transmission Control Protocol</a>
+        </p>
+        <p>CST 336 Internet Programming &mdash; Homework 1 &middot; Chad Smith</p>
+    </footer>
+</body>
+
+</html>

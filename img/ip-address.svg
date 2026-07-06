@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" font-family="Arial, sans-serif">
+  <rect width="560" height="300" fill="#ffffff"/>
+  <text x="280" y="30" fill="#0b2545" font-size="16" font-weight="bold" text-anchor="middle">IPv4 Address Structure</text>
+
+  <!-- Octet boxes -->
+  <g font-size="22" text-anchor="middle">
+    <rect x="55" y="70" width="95" height="60" rx="8" fill="#1f5d76"/>
+    <text x="102" y="108" fill="#ffffff">192</text>
+    <rect x="165" y="70" width="95" height="60" rx="8" fill="#1f5d76"/>
+    <text x="212" y="108" fill="#ffffff">168</text>
+    <rect x="275" y="70" width="95" height="60" rx="8" fill="#1f5d76"/>
+    <text x="322" y="108" fill="#ffffff">1</text>
+    <rect x="385" y="70" width="95" height="60" rx="8" fill="#0f9bb3"/>
+    <text x="432" y="108" fill="#ffffff">10</text>
+  </g>
+  <g font-size="24" fill="#12212e" text-anchor="middle">
+    <text x="158" y="108">.</text>
+    <text x="268" y="108">.</text>
+    <text x="378" y="108">.</text>
+  </g>
+
+  <!-- Brackets -->
+  <path d="M55,150 L55,162 L370,162 L370,150" fill="none" stroke="#1f5d76" stroke-width="2"/>
+  <text x="212" y="185" fill="#1f5d76" font-size="14" text-anchor="middle">Network portion (/24)</text>
+  <path d="M385,150 L385,162 L480,162 L480,150" fill="none" stroke="#0f9bb3" stroke-width="2"/>
+  <text x="432" y="185" fill="#0f9bb3" font-size="14" text-anchor="middle">Host</text>
+
+  <text x="280" y="235" fill="#566675" font-size="13" text-anchor="middle">Each of the four numbers (octets) ranges 0–255.</text>
+  <text x="280" y="258" fill="#566675" font-size="13" text-anchor="middle">The subnet mask decides where "network" ends and "host" begins.</text>
+</svg>

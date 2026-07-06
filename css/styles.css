@@ -1,0 +1,191 @@
+/* ============================================================
+   Computer Networking & TCP/IP — Homework 1 stylesheet
+   Hand-written CSS (no framework).
+   NOTE: properties marked  * NEW *  were not used in Lab 1.
+   ============================================================ */
+
+:root {
+    --bg: #eef2f6;
+    --surface: #ffffff;
+    --ink: #12212e;
+    --muted: #566675;
+    --navy: #0b2545;
+    --accent: #0f9bb3;
+    --accent-soft: #d7eef2;
+    --line: #d5dee6;
+}
+
+* {
+    box-sizing: border-box;                 /* * NEW * */
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: "Open Sans", Arial, sans-serif;
+    line-height: 1.6;                        /* * NEW * */
+}
+
+/* ---------- Header + navigation ---------- */
+header {
+    background: linear-gradient(135deg, #0b2545, #163a5f);  /* * NEW * (gradient) */
+    color: #ffffff;
+    text-align: center;
+    padding: 28px 16px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2em;
+    letter-spacing: 1px;                     /* * NEW * */
+}
+
+header p {
+    margin: 6px 0 0;
+    color: #b9cbe0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 8px;                                /* * NEW * */
+    flex-wrap: wrap;
+    background-color: var(--navy);
+    padding: 12px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;               /* * NEW * */
+    font-size: 0.9em;
+    letter-spacing: 0.5px;
+    padding: 8px 16px;
+    border-radius: 6px;                      /* * NEW * */
+    transition: background-color 0.25s;
+}
+
+nav a:hover {
+    background-color: var(--accent);
+}
+
+nav a.active {
+    background-color: var(--accent);
+}
+
+/* ---------- Main layout ---------- */
+main {
+    max-width: 900px;                        /* * NEW * */
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+section {
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(11, 37, 69, 0.08);  /* * NEW * */
+    padding: 20px 24px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: var(--navy);
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 6px;
+}
+
+h3 {
+    color: var(--accent);
+    margin-bottom: 4px;
+}
+
+a {
+    color: var(--accent);
+}
+
+/* ---------- Figures / diagrams ---------- */
+figure {
+    margin: 16px 0;
+    text-align: center;
+}
+
+figure img {
+    width: 100%;
+    max-width: 560px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+figcaption {
+    margin-top: 8px;
+    font-size: 0.9em;
+    font-style: italic;
+    color: var(--muted);
+}
+
+/* ---------- Two/three-column layout (protocols page) ---------- */
+.columns {
+    display: grid;                           /* * NEW * (grid) */
+    grid-template-columns: 1fr 1fr;          /* * NEW * */
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--accent-soft);
+    border-radius: 10px;
+    padding: 16px 18px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+/* Stack the columns on narrow screens */
+@media (max-width: 640px) {
+    .columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ---------- Tables ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+}
+
+th, td {
+    border: 1px solid var(--line);
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--navy);
+    color: #ffffff;
+}
+
+/* ---------- Blockquote ---------- */
+blockquote {
+    border-left: 4px solid var(--accent);
+    margin: 16px 0;
+    padding: 8px 16px;
+    color: var(--muted);
+    background-color: #f3f7f9;
+}
+
+/* ---------- Footer / sources ---------- */
+footer {
+    background-color: var(--navy);
+    color: #cdd9e6;
+    text-align: center;
+    padding: 20px 16px;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: #7fd4e2;
+}

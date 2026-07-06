@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The TCP/IP Model</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..800&display=swap" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>The TCP/IP Model</h1>
+        <p>Four layers that split a hard problem into manageable pieces</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Overview</a>
+        <a href="model.html" class="active">TCP/IP Model</a>
+        <a href="protocols.html">Protocols</a>
+        <a href="addressing.html">Addressing &amp; DNS</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Networking in Layers</h2>
+            <p>Moving data across the internet involves many separate jobs: turning a message
+                into packets, addressing them, choosing a route, and physically sending the
+                bits. The TCP/IP model organizes these jobs into four <strong>layers</strong>,
+                where each layer handles one responsibility and relies on the layer beneath it.
+                To send data, information travels <em>down</em> the stack; to receive it, the
+                data travels back <em>up</em>.</p>
+
+            <figure>
+                <img src="img/tcpip-layers.svg" alt="The four TCP/IP layers stacked from Application at the top to Link at the bottom, with example protocols">
+                <figcaption>The four layers, top to bottom, with example protocols at each level.</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>The Four Layers</h2>
+
+            <article>
+                <h3>1. Application Layer</h3>
+                <p>The layer closest to the user. It provides the protocols that programs use
+                    directly &mdash; for example HTTP for web pages, DNS for looking up names,
+                    and SMTP for email. When you load a website, your browser is working at
+                    this layer.</p>
+            </article>
+
+            <article>
+                <h3>2. Transport Layer</h3>
+                <p>Responsible for delivering data between programs on two hosts. TCP provides
+                    reliable, ordered delivery, while UDP offers a faster, lightweight option
+                    with no delivery guarantees. This layer also uses <strong>port numbers</strong>
+                    to keep different conversations on the same device separate.</p>
+            </article>
+
+            <article>
+                <h3>3. Internet Layer</h3>
+                <p>Handles addressing and routing. The Internet Protocol (IP) gives every device
+                    an address and decides how a packet should hop from network to network to
+                    reach its destination. This is the layer that makes a global internet possible.</p>
+            </article>
+
+            <article>
+                <h3>4. Link Layer</h3>
+                <p>The lowest layer, covering the actual hardware and local delivery &mdash;
+                    Ethernet cables, Wi-Fi, and the network cards that turn packets into
+                    electrical or radio signals on the wire.</p>
+            </article>
+        </section>
+
+        <section>
+            <h2>How a Message Travels</h2>
+            <ol>
+                <li>Your app hands its data to the <strong>Application</strong> layer.</li>
+                <li>The <strong>Transport</strong> layer splits it into segments and adds port numbers.</li>
+                <li>The <strong>Internet</strong> layer wraps each segment with source and destination IP addresses.</li>
+                <li>The <strong>Link</strong> layer sends the bits across the physical medium.</li>
+                <li>The receiving device reverses the process, unwrapping each layer in turn.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>Sources:
+            <a href="https://developer.mozilla.org/en-US/docs/Glossary/TCP_slash_IP" target="_blank" rel="noopener">MDN Web Docs</a>,
+            <a href="https://www.cloudflare.com/learning/ddos/glossary/tcp-ip/" target="_blank" rel="noopener">Cloudflare Learning Center</a>,
+            <a href="https://en.wikipedia.org/wiki/Internet_protocol_suite" target="_blank" rel="noopener">Wikipedia: Internet protocol suite</a>
+        </p>
+        <p>CST 336 Internet Programming &mdash; Homework 1 &middot; Chad Smith</p>
+    </footer>
+</body>
+
+</html>

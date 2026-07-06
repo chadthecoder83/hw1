@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" font-family="Arial, sans-serif">
+  <rect width="560" height="320" fill="#ffffff"/>
+  <!-- Internet cloud -->
+  <ellipse cx="280" cy="55" rx="80" ry="34" fill="#0b2545"/>
+  <text x="280" y="60" fill="#ffffff" font-size="16" text-anchor="middle">Internet</text>
+  <!-- Router -->
+  <rect x="235" y="140" width="90" height="42" rx="8" fill="#0f9bb3"/>
+  <text x="280" y="166" fill="#ffffff" font-size="14" text-anchor="middle">Router</text>
+  <!-- link cloud to router -->
+  <line x1="280" y1="89" x2="280" y2="140" stroke="#566675" stroke-width="2"/>
+  <!-- Devices -->
+  <g fill="#163a5f">
+    <rect x="40" y="250" width="90" height="46" rx="6"/>
+    <rect x="215" y="250" width="90" height="46" rx="6"/>
+    <rect x="390" y="250" width="90" height="46" rx="6"/>
+  </g>
+  <g fill="#ffffff" font-size="13" text-anchor="middle">
+    <text x="85" y="278">Laptop</text>
+    <text x="260" y="278">Phone</text>
+    <text x="435" y="278">Server</text>
+  </g>
+  <!-- links router to devices -->
+  <g stroke="#566675" stroke-width="2">
+    <line x1="255" y1="182" x2="85" y2="250"/>
+    <line x1="280" y1="182" x2="260" y2="250"/>
+    <line x1="305" y1="182" x2="435" y2="250"/>
+  </g>
+  <text x="280" y="118" fill="#566675" font-size="12" text-anchor="middle">data travels as packets</text>
+</svg>

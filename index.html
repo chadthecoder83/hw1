@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Networking &amp; TCP/IP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..800&display=swap" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Computer Networking &amp; TCP/IP</h1>
+        <p>How devices find each other and exchange data across the internet</p>
+    </header>
+
+    <nav>
+        <a href="index.html" class="active">Overview</a>
+        <a href="model.html">TCP/IP Model</a>
+        <a href="protocols.html">Protocols</a>
+        <a href="addressing.html">Addressing &amp; DNS</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>What Is a Computer Network?</h2>
+            <p>A computer network is a group of devices &mdash; laptops, phones, servers,
+                routers &mdash; connected so they can share data with one another. The
+                connection can be a physical cable or a wireless signal, but in every case
+                the goal is the same: move information from one machine to another reliably,
+                even when the two are on opposite sides of the world.</p>
+            <p>Rather than sending a message as one long stream, networks break it into
+                small chunks called <strong>packets</strong>. Each packet carries a piece of
+                the data plus addressing information, travels independently, and is
+                reassembled at the destination. This approach lets many conversations share
+                the same wires at once and lets the network route around congestion or
+                failures.</p>
+
+            <figure>
+                <img src="img/network-overview.svg" alt="Diagram of laptops, a phone, and a server connected through a router to the internet">
+                <figcaption>Devices connect through a router, and data crosses the network as packets.</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Why "TCP/IP"?</h2>
+            <p>The internet works because every device agrees to follow the same rules, called
+                <strong>protocols</strong>. TCP/IP is the family of protocols that runs the
+                modern internet. It is named after its two most important members: the
+                <strong>Transmission Control Protocol (TCP)</strong>, which makes sure data
+                arrives complete and in order, and the <strong>Internet Protocol (IP)</strong>,
+                which handles addressing and routing so packets reach the right machine.</p>
+            <p>Because these rules are open and shared, hardware and software from completely
+                different vendors can all communicate &mdash; an Apple laptop, an Android phone,
+                and a Linux server all speak the same language on the network.</p>
+
+            <blockquote>
+                A protocol is simply an agreed-upon set of rules for formatting and exchanging
+                data, so that two machines built by different people can still understand each other.
+            </blockquote>
+        </section>
+
+        <section>
+            <h2>What These Pages Cover</h2>
+            <ol>
+                <li><a href="model.html">The TCP/IP Model</a> &mdash; the four layers that organize how networking works.</li>
+                <li><a href="protocols.html">Protocols</a> &mdash; a closer look at TCP, UDP, IP, and DNS.</li>
+                <li><a href="addressing.html">Addressing &amp; DNS</a> &mdash; how IP addresses are structured and how names become numbers.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>Sources:
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview" target="_blank" rel="noopener">MDN Web Docs</a>,
+            <a href="https://www.cloudflare.com/learning/ddos/glossary/tcp-ip/" target="_blank" rel="noopener">Cloudflare Learning Center</a>,
+            <a href="https://en.wikipedia.org/wiki/Internet_protocol_suite" target="_blank" rel="noopener">Wikipedia: Internet protocol suite</a>
+        </p>
+        <p>CST 336 Internet Programming &mdash; Homework 1 &middot; Chad Smith</p>
+    </footer>
+</body>
+
+</html>
